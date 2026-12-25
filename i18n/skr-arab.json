@@ -1,0 +1,16 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"odbcdatabase": "OdbcDatabase",
+	"odbcdatabase-desc": "ڈرائیور جیہڑا بیرونی ڈیٹا ایکسٹینشن دی مدد کیتے PHP <code>odbc_*</code> کمانڈاں دی لائبریری ورتیندا ہے",
+	"odbcdatabase-odbc-missing": "ODBC فنکشن موجود کائنی۔ یقینی بݨاوو جو <code>PHP:ODBC</code> نصب ہے۔",
+	"odbcdatabase-connection-error": "سرور [{{1}}] نال جوڑݨ وچ غلطی: {{2}}",
+	"odbcdatabase-free-error": "ODBC نتیجہ آزاد کائنی کیتا ونڄ سڳیا",
+	"odbcdatabase-fetch-object-error": "شے گھنݨ دوران غلطی: [{{1}}] {{2}}",
+	"odbcdatabase-fetch-row-error": "قطار گھنݨ دوران غلطی: [{{1}}] {{2}}",
+	"odbcdatabase-insert-id-unsupported": "فنکشن insertId() غیر معاون ہے۔",
+	"odbcdatabase-unknown-server-version": "نامعلوم ODBC سرور ورژن۔"
+}
